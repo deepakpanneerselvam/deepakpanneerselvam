@@ -1,6 +1,4 @@
-Absolutely. I would make this feel more like a **premium architect portfolio** than a traditional CV: strong visual hierarchy, colorful technology badges, architecture diagrams, AI/cloud sections, patent highlight, and **no company names**.
 
-I also updated your LinkedIn link.
 
 # 👋 **Deepak Panneerselvam**
 
