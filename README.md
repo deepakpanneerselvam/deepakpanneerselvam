@@ -1,127 +1,97 @@
-
-
-# 👋 **Deepak Panneerselvam**
-
-### 🧠 Technical & Solution Architect · ☁️ AWS · 🤖 Generative AI · ☕ Enterprise Java · 📊 Data Platforms · 🚀 Cloud Modernization
+# 👋 Deepak Panneerselvam
 
 <p align="center">
-
-<a href="https://github.com/deepakpanneerselvam">
-<img src="https://img.shields.io/badge/GitHub-deepakpanneerselvam-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/deepak-panneerselvam-9a08a711/">
-<img src="https://img.shields.io/badge/LinkedIn-Deepak%20Panneerselvam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:deepak.panneerselvam@yahoo.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
+  <a href="https://github.com/deepakpanneerselvam">
+    <img src="https://img.shields.io/badge/GitHub-Deepak%20Panneerselvam-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://www.linkedin.com/in/deepak-panneerselvam-9a08a711/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:deepak.panneerselvam@yahoo.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=850&lines=Technical+%26+Solution+Architect;Enterprise+Java+%7C+AWS+%7C+GenAI;Big+Data+%7C+Distributed+Systems+%7C+Blockchain;AIOps+%7C+FinOps+%7C+Cloud+Modernization;Designing+Intelligent+Enterprise+Platforms" alt="Typing animation">
+</p>
 
-<img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-3.x-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-Cloud-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Amazon%20Bedrock-GenAI-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-RAG-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/LangGraph-Agentic%20AI-5B21B6?style=flat-square"/>
-<img src="https://img.shields.io/badge/Kubernetes-EKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kafka-Streaming-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Enterprise%20Java-☕-ED8B00?style=flat-square">
+  <img src="https://img.shields.io/badge/AWS-☁️-FF9900?style=flat-square">
+  <img src="https://img.shields.io/badge/GenAI-🤖-8B5CF6?style=flat-square">
+  <img src="https://img.shields.io/badge/Big%20Data-📊-06B6D4?style=flat-square">
+  <img src="https://img.shields.io/badge/Blockchain-⛓️-14B8A6?style=flat-square">
+  <img src="https://img.shields.io/badge/AIOps-🚨-EF4444?style=flat-square">
+  <img src="https://img.shields.io/badge/FinOps-💰-22C55E?style=flat-square">
 </p>
 
 ---
 
-## 🌟 **Architect at the Intersection of Cloud, Data & AI**
+## 🧠 Architecting at the Intersection of Software, Cloud, Data & AI
 
-I design and evolve **enterprise-scale technology platforms** across cloud-native engineering, distributed systems, data platforms and Generative AI.
-
-My focus is on turning complex engineering and operational problems into **scalable, resilient and intelligent solutions**.
-
-```text
-       ☕ ENTERPRISE JAVA
-               │
-               ▼
-       ☁️ CLOUD ARCHITECTURE
-               │
-               ▼
-        📊 DATA PLATFORMS
-               │
-               ▼
-       🤖 GENERATIVE AI
-               │
-               ▼
-       🧠 AGENTIC SYSTEMS
-               │
-               ▼
-          🚀 AIOps / FinOps
-```
-
----
-
-# 🎯 **What I Architect**
+I design **scalable, resilient and intelligent enterprise platforms** across:
 
 <table>
 <tr>
-<td width="25%" align="center">
+<td align="center" width="20%">
 
-### ☕ Java
+### ☕
 
-Enterprise Java
+**Enterprise Java**
+
+Java
 Spring Boot
 Microservices
-REST / GraphQL
-gRPC
-Event-Driven Systems
+APIs
 
 </td>
+<td align="center" width="20%">
 
-<td width="25%" align="center">
+### ☁️
 
-### ☁️ AWS
+**Cloud**
 
+AWS
 EKS
-ECS
-EC2
 RDS
-Lambda
-S3
-DynamoDB
-Redshift
+Serverless
 
 </td>
+<td align="center" width="20%">
 
-<td width="25%" align="center">
+### 🤖
 
-### 🤖 GenAI
+**GenAI**
 
-Amazon Bedrock
-Claude
-GPT
-LangChain
-LangGraph
+Bedrock
 RAG
-Tool Calling
-AI Agents
+Agents
+LangGraph
 
 </td>
+<td align="center" width="20%">
 
-<td width="25%" align="center">
+### 📊
 
-### 📊 Data
+**Big Data**
 
 Kafka
 Spark
 Hadoop
 Data Lakes
-ETL / ELT
-OpenSearch
-Cassandra
-MongoDB
+
+</td>
+<td align="center" width="20%">
+
+### ⛓️
+
+**Blockchain**
+
+DLT
+Smart Contracts
+Corda
+Hyperledger
 
 </td>
 </tr>
@@ -129,399 +99,520 @@ MongoDB
 
 ---
 
-# 🤖 **Generative AI & Agentic AI**
+## 🌟 My Architecture Journey
 
-My current architecture interests are centered around **enterprise-grade Generative AI systems** that go beyond simple chat interfaces.
-
-### 🔥 Core Capabilities
-
-`Amazon Bedrock` · `Claude` · `OpenAI GPT` · `LangChain` · `LangGraph` · `LangChain4j` · `RAG` · `Vector Search` · `Tool Calling` · `Function Calling` · `Agent Orchestration` · `Prompt Engineering` · `AI Guardrails` · `Root Cause Analysis`
-
-### 🧩 Enterprise AI Pattern
-
-```mermaid
-flowchart LR
-
-A["👤 User / Incident / Business Request"]
-
-A --> B["🧠 Global Triage Agent"]
-
-B --> C["🔎 RAG"]
-B --> D["🛠️ Tool Calling"]
-B --> E["📡 Operational Context"]
-
-C --> F[("📚 Knowledge Repository")]
-C --> G[("🔍 Vector Store")]
-
-D --> H["☁️ AWS"]
-D --> I["☸️ Kubernetes"]
-D --> J["📊 CloudWatch"]
-D --> K["🎫 Jira"]
-D --> L["💬 Slack"]
-
-E --> M["🧩 Context Aggregation"]
-
-F --> M
-G --> M
-H --> M
-I --> M
-J --> M
-K --> M
-L --> M
-
-M --> N["🤖 Amazon Bedrock"]
-N --> O["🎯 RCA / Recommendation / Action"]
+```text
+☕ Enterprise Java
+        ↓
+⚙️ Distributed Systems
+        ↓
+📊 Big Data & Data Platforms
+        ↓
+📡 Streaming & Event-Driven Architecture
+        ↓
+⛓️ Blockchain & Distributed Ledger
+        ↓
+☁️ AWS & Cloud-Native Platforms
+        ↓
+🤖 Generative AI & RAG
+        ↓
+🧠 Agentic AI
+        ↓
+🚨 AIOps + 💰 FinOps
 ```
 
 ---
 
-# 🚨 **Enterprise AIOps**
+# 🤖 Generative AI & Agentic AI
 
-### **One Intelligent Operations Layer**
+I focus on **enterprise AI systems that reason over real operational and business context**, rather than simple chatbot experiences.
 
-The architectural direction I am exploring is a **unified AIOps platform** capable of understanding incidents across infrastructure, applications, databases, migration workloads and business services.
+<p align="center">
+  <img src="https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
+  <img src="https://img.shields.io/badge/Claude-5B21B6?style=for-the-badge">
+  <img src="https://img.shields.io/badge/OpenAI%20GPT-412991?style=for-the-badge&logo=openai&logoColor=white">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge">
+  <img src="https://img.shields.io/badge/LangGraph-111827?style=for-the-badge">
+  <img src="https://img.shields.io/badge/RAG-06B6D4?style=for-the-badge">
+</p>
 
-```mermaid
-flowchart TD
+### Core Areas
 
-INC["🚨 Incident / Alert"]
+`RAG` `Vector Search` `Tool Calling` `Function Calling` `Agent Orchestration` `Prompt Engineering` `AI Guardrails` `Context Aggregation` `Canonical Knowledge Models` `Root Cause Analysis`
 
-INC --> TRIAGE["🧠 Global Triage Agent"]
+### Enterprise AI Pattern
 
-TRIAGE --> MIG["🔄 Migration"]
-TRIAGE --> INFRA["☁️ Infrastructure"]
-TRIAGE --> PROD["🧩 Product / Application"]
-TRIAGE --> DB["🗄️ Database"]
-TRIAGE --> FIN["💰 FinOps"]
-
-MIG --> DMS["AWS DMS"]
-MIG --> CDC["Debezium / CDC"]
-
-INFRA --> K8S["Kubernetes / EKS"]
-INFRA --> NET["Network"]
-INFRA --> AWS["AWS Infrastructure"]
-
-PROD --> API["API / Microservices"]
-PROD --> KAFKA["Kafka"]
-PROD --> DEP["Deployment"]
-
-DB --> RDS["RDS / Database"]
-
-DMS --> RCA["🧠 RCA Synthesizer"]
-CDC --> RCA
-K8S --> RCA
-NET --> RCA
-AWS --> RCA
-API --> RCA
-KAFKA --> RCA
-DEP --> RCA
-RDS --> RCA
-
-RCA --> REC["💡 Recommendation & Remediation"]
-
-REC --> SLACK["💬 Slack"]
-REC --> JIRA["🎫 Jira"]
+```text
+                👤 User / Incident
+                       │
+                       ▼
+              🧠 Global Triage Agent
+                       │
+          ┌────────────┼────────────┐
+          ▼            ▼            ▼
+        🔎 RAG       🛠️ Tools     📡 Context
+          │            │            │
+          ▼            ▼            ▼
+     Knowledge      AWS / K8s     Logs / Metrics
+     Repository     Jira / Slack   Telemetry
+          │            │            │
+          └────────────┼────────────┘
+                       ▼
+                🤖 Amazon Bedrock
+                       │
+                       ▼
+           🎯 RCA / Recommendation
+                       │
+                       ▼
+                  🛠️ Action
 ```
-
-### 🔥 AIOps Capabilities
-
-* Global incident triage
-* Multi-agent investigation
-* Root-cause analysis
-* CloudWatch intelligence
-* Kubernetes diagnostics
-* Database diagnostics
-* Network analysis
-* Kafka analysis
-* Deployment correlation
-* Historical incident correlation
-* Runbook retrieval
-* AI-assisted remediation
 
 ---
 
-# 💰 **AI-Powered FinOps**
+# 🚨 Enterprise AIOps
 
-Designed around the idea of turning raw AWS cost data into **actionable engineering intelligence**.
+### One Intelligent Operations Layer
 
-```mermaid
-flowchart LR
+A unified architecture for analyzing incidents across **infrastructure, applications, databases, migrations, messaging and business services**.
 
-CUR["💰 AWS CUR"] --> S3["🪣 Amazon S3"]
-S3 --> RS["📊 Amazon Redshift"]
-
-RS --> A["🔍 Cost Analysis"]
-
-A --> I["Idle Resources"]
-A --> R["Rightsizing"]
-A --> SP["Savings Plans"]
-A --> E["EBS / Storage"]
-A --> TAG["Tag Compliance"]
-A --> DB["RDS"]
-A --> K["Kafka / MSK"]
-A --> DMS["AWS DMS"]
-
-I --> AI["🤖 Amazon Bedrock"]
-R --> AI
-SP --> AI
-E --> AI
-TAG --> AI
-DB --> AI
-K --> AI
-DMS --> AI
-
-AI --> OUT["🎯 AI Recommendations"]
-
-OUT --> SLACK["💬 Slack"]
-OUT --> QS["📊 QuickSight"]
-OUT --> MAIL["📧 Email"]
+```text
+                         🚨 INCIDENT
+                              │
+                              ▼
+                    🧠 GLOBAL TRIAGE
+                              │
+       ┌──────────────────────┼──────────────────────┐
+       ▼                      ▼                      ▼
+  🔄 MIGRATION            ☁️ INFRA              🧩 PRODUCT
+       │                      │                      │
+   DMS / CDC             K8s / Network          APIs / Kafka
+       │                      │                      │
+       └──────────────────────┼──────────────────────┘
+                              ▼
+                     🧠 RCA SYNTHESIZER
+                              │
+                              ▼
+                  💡 RECOMMENDATION ENGINE
+                              │
+                       ┌──────┴──────┐
+                       ▼             ▼
+                     💬 Slack      🎫 Jira
 ```
 
-### 💡 FinOps Intelligence
+### AIOps Capabilities
 
-`Cost Anomaly Detection` · `Rightsizing` · `Savings Plans` · `Idle Resources` · `Storage Optimization` · `Tag Compliance` · `RDS Cost Analysis` · `Kafka/MSK Analysis` · `DMS Cost Analysis`
+`Incident Triage` `RCA` `CloudWatch Intelligence` `Kubernetes Diagnostics` `Database Diagnostics` `Network Analysis` `Kafka Analysis` `Deployment Correlation` `Historical Incident Retrieval` `Runbook Retrieval` `AI-assisted Remediation`
 
 ---
 
-# 🔄 **Hybrid Migration Intelligence**
+# 💰 AI-Powered FinOps
+
+Turning AWS billing and infrastructure telemetry into **engineering intelligence**.
+
+```text
+💰 AWS CUR
+   │
+   ▼
+🪣 Amazon S3
+   │
+   ▼
+📊 Amazon Redshift
+   │
+   ▼
+🔍 Cost Analysis
+   │
+   ├── Idle Resources
+   ├── Rightsizing
+   ├── Savings Plans
+   ├── Storage
+   ├── Tag Compliance
+   ├── RDS
+   ├── Kafka / MSK
+   └── DMS
+            │
+            ▼
+      🤖 Amazon Bedrock
+            │
+            ▼
+      🎯 Recommendations
+            │
+      ┌─────┼─────┐
+      ▼     ▼     ▼
+    Slack  Email QuickSight
+```
+
+---
+
+# 📊 Big Data & Data Engineering
+
+One of the strongest parts of my engineering background is **large-scale data processing, streaming and distributed data architecture**.
+
+### ⚡ Big Data Technologies
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white">
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white">
+  <img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black">
+  <img src="https://img.shields.io/badge/HBase-336791?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge">
+</p>
+
+### Data Architecture
+
+```text
+          📥 DATA SOURCES
+               │
+     ┌─────────┼─────────┐
+     ▼         ▼         ▼
+   APIs      Events     Files
+     │         │         │
+     └─────────┼─────────┘
+               ▼
+         📡 Kafka / Streams
+               │
+               ▼
+       ⚡ Spark / Processing
+               │
+      ┌────────┼────────┐
+      ▼        ▼        ▼
+   🗄️ NoSQL   🪣 Data Lake   🔎 Search
+      │        │        │
+      └────────┼────────┘
+               ▼
+        📊 Analytics / ML
+```
+
+### Big Data Focus
+
+* Real-time event streaming
+* Kafka-based architectures
+* Spark processing
+* Hadoop ecosystems
+* Data Lake architecture
+* NoSQL data modeling
+* High-volume ingestion
+* Distributed storage
+* Data processing pipelines
+* ML/NLP-driven analytics
+* Search and analytics platforms
+
+---
+
+# ⛓️ Blockchain & Distributed Ledger
+
+I have also worked extensively on **enterprise blockchain and distributed ledger architecture**, including smart-contract concepts and decentralized transaction platforms.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Blockchain-0F766E?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Distributed%20Ledger-115E59?style=for-the-badge">
+  <img src="https://img.shields.io/badge/R3%20Corda-4B5563?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Hyperledger-F7F7F7?style=for-the-badge&logo=hyperledger&logoColor=111827">
+  <img src="https://img.shields.io/badge/Smart%20Contracts-14B8A6?style=for-the-badge">
+</p>
+
+### Blockchain Architecture
+
+```text
+              👤 PARTICIPANTS
+                    │
+        ┌───────────┼───────────┐
+        ▼           ▼           ▼
+      Bank        FinTech     Institution
+        │           │           │
+        └───────────┼───────────┘
+                    ▼
+             ⛓️ DLT NETWORK
+                    │
+         ┌──────────┼──────────┐
+         ▼          ▼          ▼
+      Ledger     Contracts   Identity
+         │          │          │
+         └──────────┼──────────┘
+                    ▼
+             🔐 Trust Layer
+                    │
+                    ▼
+          💸 Settlement / Reconciliation
+```
+
+### Blockchain Focus
+
+* Distributed ledger architecture
+* Enterprise blockchain
+* Smart contracts
+* Transaction workflows
+* Payment and settlement
+* Reconciliation
+* Permissioned blockchain
+* Corda
+* Hyperledger Fabric
+* Hyperledger Composer
+* Blockchain prototyping
+
+---
+
+# 🔄 Hybrid Migration Intelligence
 
 ### On-Prem → AWS RDS
 
-A specialized intelligence layer for migrations involving:
+```text
+🗄️ ON-PREM DATABASE
+        │
+        ├──────────────► AWS DMS Snapshot
+        │                       │
+        │                       ▼
+        │                   ☁️ RDS
+        │
+        └──────────────► Debezium CDC
+                                │
+                                ▼
+                           📡 Kafka
+                                │
+                                ▼
+                             ☁️ RDS
 
-**AWS DMS + Debezium + Kafka + Amazon RDS**
-
-```mermaid
-flowchart LR
-
-SRC["🗄️ On-Prem DB"]
-
-SRC --> DMS["AWS DMS Snapshot"]
-DMS --> RDS["☁️ Amazon RDS"]
-
-SRC --> CDC["Debezium CDC"]
-CDC --> KAFKA["Apache Kafka"]
-KAFKA --> RDS
-
-DMS --> MON["📡 Migration Intelligence"]
-CDC --> MON
-KAFKA --> MON
-RDS --> MON
-
-MON --> RCA["🧠 Failure RCA"]
-MON --> READY["✅ Readiness Check"]
-MON --> CONS["🔍 Data Consistency"]
-MON --> REM["🛠️ Remediation"]
+                         🧠 AIOps Layer
+                                │
+             ┌──────────────────┼─────────────────┐
+             ▼                  ▼                 ▼
+          Failure RCA     Readiness Check    Consistency
 ```
 
-### Priority Areas
+### Key Areas
 
-🟥 Hybrid migration RCA
-🟧 Flaky DMS analysis
-🟨 Debezium CDC validation
-🟩 Backlog / lag analysis
-🟦 Data consistency
-🟪 Pre-migration readiness
-⬜ Network diagnostics
+`AWS DMS` `Debezium` `Kafka` `RDS` `CDC` `Data Consistency` `Lag Analysis` `Network Diagnostics` `Migration RCA`
 
 ---
 
-# 🏗️ **Cloud Modernization**
+# ☁️ Cloud Modernization
 
 ```text
-🏛️ Legacy Systems
-        │
-        ▼
+🏛️ Legacy
+   ↓
 ☕ Enterprise Java
-        │
-        ▼
+   ↓
 🧩 Microservices
-        │
-        ▼
+   ↓
 🐳 Containers
-        │
-        ▼
-☸️ Amazon EKS
-        │
-        ▼
+   ↓
+☸️ Kubernetes / EKS
+   ↓
 🔄 CI/CD + GitOps
-        │
-        ▼
+   ↓
 📡 Observability
-        │
-        ▼
+   ↓
 🤖 AI-Augmented Operations
 ```
 
-### Architecture Focus
-
-`Java Modernization` · `Spring Boot Modernization` · `EC2 → EKS` · `Database Migration` · `Containerization` · `Kubernetes` · `Event-Driven Architecture` · `AWS Well-Architected` · `CI/CD` · `High Availability`
-
 ---
 
-# 🧠 **Technology Matrix**
+# 🏆 Patents & Innovation
 
-| Domain                | Technologies                                               |
-| --------------------- | ---------------------------------------------------------- |
-| ☕ **Enterprise Java** | Java 21, Spring Boot 3, Spring Framework 6, Spring Cloud   |
-| 🤖 **GenAI**          | Bedrock, Claude, GPT, LangChain, LangGraph, LangChain4j    |
-| 🔎 **RAG**            | OpenSearch, Vector Search, Knowledge Repositories          |
-| ☁️ **AWS**            | EKS, ECS, EC2, RDS, Lambda, S3, DynamoDB, Redshift, Athena |
-| 📡 **Streaming**      | Kafka, Spark, Event-Driven Architecture                    |
-| 📊 **Data**           | Data Lakes, ETL/ELT, Hadoop, HBase, Cassandra, MongoDB     |
-| 🐳 **Containers**     | Docker, Kubernetes, EKS                                    |
-| 🔄 **Engineering**    | Git, GitHub Actions, CI/CD, Maven, JUnit                   |
-| 🧠 **Architecture**   | Microservices, CQRS, API Gateway, Service Mesh, Serverless |
-
----
-
-# 🏆 **Patents & Innovation**
-
-## 🛡️ System and Method for Providing On-Demand Resiliency Services
+### 🛡️ System and Method for Providing On-Demand Resiliency Services
 
 **Role:** Inventor
 **Patent:** `US10592359B2`
 
-An invention addressing **failure management and dynamic resiliency of dependency services in distributed computing environments**.
+Failure management and dynamic resiliency for dependency services in distributed computer architectures.
 
-🔗 **[View US Patent →](https://patents.google.com/patent/US10592359B2/en?inventor=Deepak+Panneerselvam)**
+🔗 [View US Patent →](https://patents.google.com/patent/US10592359B2/en?inventor=Deepak+Panneerselvam)
 
 ---
 
-## 🗣️ VoicePe — Smart Device Payment & Recharge
+### 🗣️ VoicePe — Smart Device Payment & Recharge
 
 **Role:** Ideation · Prototype · Pitch Deck · Patent
 
-Concept for AI/NLP-powered voice-driven:
-
-`Mobile Payments` · `Recharge` · `DTH` · `Ticketing` · `Autonomous Transactions`
-
-🔗 **[View IP Information →](https://ipindiaservices.gov.in/)**
+AI/NLP-powered voice-driven payments, recharge, DTH services and ticketing.
 
 ---
 
-# 📂 **Open Source & Engineering Projects**
+# 📂 Selected Engineering Projects
 
-Selected work across several areas of software engineering and technology exploration:
+<table>
+<tr>
+<td width="50%">
 
-### 🔗 Blockchain & Distributed Systems
+### 🧠 PMMLasService
 
-[**LendingChain**](https://github.com/deepakpanneerselvam/LendingChain)
+Machine Learning / PMML serving
 
-### 🧠 Machine Learning
+<a href="https://github.com/deepakpanneerselvam/PMMLasService">
+<img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github">
+</a>
 
-[**PMMLasService**](https://github.com/deepakpanneerselvam/PMMLasService)
+</td>
+<td width="50%">
 
-### 📡 Messaging & XMPP
+### ⛓️ LendingChain
 
-[**PhoneGapXMPPService**](https://github.com/deepakpanneerselvam/PhoneGapXMPPService)
+Blockchain / FinTech / Distributed Ledger
 
-### 🤖 Automation
+<a href="https://github.com/deepakpanneerselvam/LendingChain">
+<img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github">
+</a>
 
-[**miningBot**](https://github.com/deepakpanneerselvam/miningBot)
+</td>
+</tr>
 
-### 🎯 Application Platforms
+<tr>
+<td width="50%">
 
-[**MultiLotto**](https://github.com/deepakpanneerselvam/MultiLotto)
+### 📡 PhoneGapXMPPService
+
+Messaging / XMPP / Distributed Communication
+
+<a href="https://github.com/deepakpanneerselvam/PhoneGapXMPPService">
+<img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github">
+</a>
+
+</td>
+<td width="50%">
+
+### 🤖 miningBot
+
+Automation / Bot Architecture
+
+<a href="https://github.com/deepakpanneerselvam/miningBot">
+<img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github">
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🎯 MultiLotto
+
+Application / Platform Engineering
+
+<a href="https://github.com/deepakpanneerselvam/MultiLotto">
+<img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github">
+</a>
+
+</td>
+<td width="50%">
+
+### 🔗 Lisk
+
+Blockchain / Distributed Systems
+
+<a href="https://github.com/deepakpanneerselvam/lisk">
+<img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github">
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 🎓 **Certifications**
+# 🎓 Certifications
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white">
 
-<img src="https://img.shields.io/badge/AWS-AI%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-AI%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
 
-<img src="https://img.shields.io/badge/Blockchain-Certified%20Architect-6E56CF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Blockchain-Certified%20Architect-0F766E?style=for-the-badge">
 
 </p>
 
 ---
 
-# 📚 **Architecture Evolution**
+# 📚 Technology Timeline
 
-```mermaid
-timeline
-    title Technology Journey
-
-    2004 : Enterprise Java
-    2010 : Distributed Systems
-    2012 : Big Data
-    2014 : Streaming & Data Platforms
-    2018 : Cloud & Microservices
-    2020 : AWS & Cloud Native
-    2023 : Generative AI
-    2024 : Enterprise AI / RAG
-    2025 : AI-powered FinOps & Production Support
-    2026 : Agentic AI / AIOps
+```text
+2004  ── ☕ Enterprise Java
+          │
+2010  ── ⚙️ Distributed Systems
+          │
+2012  ── 📊 Big Data
+          │
+2014  ── 📡 Streaming & Data Platforms
+          │
+2018  ── ☁️ Cloud & Microservices
+          │
+2020  ── 🚀 AWS Cloud Native
+          │
+2023  ── 🤖 Generative AI
+          │
+2024  ── 🔎 Enterprise RAG
+          │
+2025  ── 💰 FinOps + 🚨 Production AI
+          │
+2026  ── 🧠 Agentic AI + AIOps
 ```
 
 ---
 
-# 🔭 **Currently Exploring**
+# 🔭 Currently Exploring
 
 ### 🤖 Agentic AI
 
-Autonomous multi-agent workflows capable of reasoning, retrieving enterprise context, using tools and coordinating actions.
+Multi-agent systems capable of reasoning, retrieval, tool use and coordinated actions.
 
 ### 🚨 AIOps
 
-AI-assisted incident triage, RCA, operational intelligence and remediation.
+Intelligent incident triage, RCA and remediation.
 
 ### 💰 FinOps + GenAI
 
-Using AI to connect cloud costs with engineering decisions.
+Connecting cloud cost data with engineering decisions.
 
-### 🧠 Enterprise RAG
+### 📊 Intelligent Data Platforms
 
-Building grounded AI systems around organizational knowledge, operational telemetry and historical incidents.
+Combining streaming, data lakes, search and AI.
+
+### ⛓️ Blockchain + AI
+
+Exploring intelligent systems around decentralized and tokenized architectures.
 
 ### ☁️ Cloud Architecture
 
-Designing resilient, observable, cost-aware cloud-native platforms.
+Resilient, observable and cost-aware cloud-native systems.
 
 ---
 
-# 💭 **Architecture Philosophy**
-
-> ### **Build for Scale.**
->
-> ### **Design for Failure.**
->
-> ### **Observe Everything.**
->
-> ### **Automate What Repeats.**
->
-> ### **Use AI Where Intelligence Matters.**
-
----
-
-# 🌐 **Let's Connect**
+# 💭 Architecture Philosophy
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/deepak-panneerselvam-9a08a711/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+### **BUILD FOR SCALE**
 
-<a href="https://github.com/deepakpanneerselvam">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+### **DESIGN FOR FAILURE**
 
-<a href="mailto:deepak.panneerselvam@yahoo.com">
-<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+### **OBSERVE EVERYTHING**
+
+### **AUTOMATE WHAT REPEATS**
+
+### **USE AI WHERE INTELLIGENCE MATTERS**
 
 </p>
 
 ---
 
+# 🌐 Connect
+
 <p align="center">
 
-### 🚀 **Architecting the intersection of Enterprise Java, AWS, Data & Generative AI**
+<a href="https://github.com/deepakpanneerselvam">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
-⭐ **Explore my repositories** · 💡 **Explore my architecture work** · 🤝 **Let's build something intelligent**
+<a href="https://www.linkedin.com/in/deepak-panneerselvam-9a08a711/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
 
+<a href="mailto:deepak.panneerselvam@yahoo.com">
+<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:8B5CF6,50:3B82F6,100:06B6D4&section=footer">
 </p>
